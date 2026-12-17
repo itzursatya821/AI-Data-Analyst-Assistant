@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+users.db
+ai_analyst.db
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
